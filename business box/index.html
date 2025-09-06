@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>business box</title>
+    <style>
+        body{
+            width: 70%;
+            margin:40px auto;
+            background-color: #f2f2f2;
+            font-family:  Georgia, 'Times New Roman', Times, serif;
+        }
+        main{
+        display: flex;
+        gap: 20px;
+        }
+        div{
+            padding: 20px;
+        }
+        h2{
+            text-align: center;
+            margin-top: 10px;
+        }
+        section{
+            background-color: #faf9f9;
+            border: 1px solid rgb(209, 207, 207);
+            border-radius: 20px;
+        }
+        section img{
+            border-radius: 10px;
+        }
+
+        .cta{
+           display: block;
+           width: 15%;
+           margin: auto;
+            text-align: center;
+            padding:5px 10px;
+            text-decoration: none;
+            border-radius: 15px;
+            font-size: 18px;
+            color: #fcfcfc;
+            box-shadow: px 2px 2px rgb(177, 176, 176);
+            transition: transform 0.5s;
+            background-color: pink;
+        animation: colorchange 3s infinite alternate;
+        }
+        
+
+        .cta:hover{
+           transform:scale(1.1) translateY(-6px);
+        }
+        @keyframes colorchange {
+            0% {
+             background-color: rgb(219, 163, 172);
+            }
+            50%{
+                background-color: rgb(202, 78, 182);
+            }
+            100%{
+                background-color: rgb(146, 69, 218);
+            }
+        }
+        @media(max-width:767px){
+            main{
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <section>
+            <img src="purple.webp" alt="pic" width="100%">
+            <div>
+                <h2>Titel</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi temporibus, voluptas id, rem pariatur
+                exercitationem laudantium hic quo dolorem doloremque quaerat, excepturi odio? Impedit fuga expedita
+                accusamus, ab animi dolore.</p>
+            
+                <a class="cta" href="#">click</a>
+            </div>
+        </section>
+        <section>
+             <img src="purple.webp" alt="pic" width="100%">
+             <div>
+                <h2>Titel</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi temporibus, voluptas id, rem pariatur
+                exercitationem laudantium hic quo dolorem doloremque quaerat, excepturi odio? Impedit fuga expedita
+                accusamus, ab animi dolore.</p>
+                <a class="cta" href="#">click</a>
+            </div>
+            
+        </section>
+        <section>
+             <img src="purple.webp" alt="pic" width="100%">
+             <div>
+                <h2>Titel</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi temporibus, voluptas id, rem pariatur
+                exercitationem laudantium hic quo dolorem doloremque quaerat, excepturi odio? Impedit fuga expedita
+                accusamus, ab animi dolore.</p>
+                <a class="cta" href="#">click</a>
+            </div>
+            
+        </section>
+    </main>
+</body>
+
+</html>
